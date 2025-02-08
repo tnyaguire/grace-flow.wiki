@@ -1,7 +1,5 @@
-**PAY PULSE**  
-**The Ultimate Payment Bridge for Zimbabwe’s Mobile Money Transactions**
-
----
+# PAY PULSE 
+## The Ultimate Payment Bridge for Zimbabwe’s Mobile Money Transactions
 
 ### **Why Choose PayPulse?**
 
@@ -21,7 +19,7 @@ Effortlessly power your business with Zimbabwe’s top mobile money services! Pa
 
 ---
 
-### **How It Works**
+### How It Works
 
 1️⃣ **Deposits** – Customers select mobile money, confirm payment, and start using your services instantly
 
